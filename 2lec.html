@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 2 Notes - Introduction to HTML</title>
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <center>
+    <h1>📚 Lecture 2: Introduction to HTML</h1>
+  </center>
+
+
+
+  <!-- Video Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <h2>🎥 Lecture Video</h2>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <details>
+          <summary>Lecture 2: Introduction To HTML.</summary>
+          <iframe width="1000" height="500" src="https://www.youtube.com/embed/1pcikNlDB-4?start=379"
+            title="YouTube video" allowfullscreen>
+          </iframe>
+        </details>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Notes Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📝 Detailed Lecture Notes</h2>
+
+        <h1>What is HTML?</h1>
+        <p>
+          <strong>Full Form: </strong> Hyper Text Markup Language<br><br>
+          <strong>Meaning: </strong>
+        <ul>
+          • Hyper Text: Text with hyperlinks that connect one page to another.<br><br>
+          • Markup Language: A language used to "markup" content to define structure and presentation on a web page.
+        </ul>
+        <strong>Historical Context: </strong><br><br>
+        • The first website was very basic with hyperlinked text.<br><br>
+        • There was no search functionality in browsers; navigation was manual via hyperlinks.
+        </p>
+
+        <h1>Setting up Your Environment</h1>
+        <p>
+          • Recommended editor: VS Code (Visual Studio Code)<br><br>
+          • Important Extensions to install:<br>
+        <ul>
+          • Live Server<br><br>
+          • Live Preview<br><br>
+          • Prettier<br>
+        </ul>
+        • Creating a folder and opening it in VS Code.<br><br>
+        • Creating your first file: index.html<br>
+        </p>
+
+        <h1> Basic HTML Structure and Tags</h1>
+        <p>
+          <strong>a. Writing Basic Content</strong>
+        <ul>
+          • Write simple text and open it in browser using Live Server.<br><br>
+          • Example: "Hello Coder Army, How are you all?"
+        </ul>
+        <strong>b. Tags and Elements</strong>
+        <ul>
+          <strong>• Tag: </strong> A keyword wrapped within angle brackets; e.g. &lt;h1&gt;,<br><br>
+          <strong>• Element: </strong> The opening tag, content, and closing tag combined; e.g.
+          &lt;h1&gt;Hello&lt;/h1&gt;, <br><br>
+          • Tags give semantic meaning and structure to content.
+        </ul>
+        </p>
+
+        <h1>Important HTML Tags and Their Usage</h1>
+        <p>
+        <table border="1" cellpadding="10" cellspacing="0">
+          <tr>
+            <th>Tag</th>
+            <th>Usage</th>
+            <th>Example</th>
+          </tr>
+          <tr>
+            <td>&lt;h1&gt; to &lt;h6&gt;</td>
+            <td>Headings with semantic priority</td>
+            <td>&lt;h1&gt;Important&lt;/h1&gt;,<br>&lt;h2&gt;Subheading&lt;/h2&gt;</td>
+          </tr>
+          <tr>
+            <td>&lt;p&gt;</td>
+            <td>Paragraph text</td>
+            <td>&lt;p&gt;This is a paragraph.&lt;/p&gt;</td>
+          </tr>
+          <tr>
+            <td>&lt;hr&gt;</td>
+            <td>Horizontal line separator</td>
+            <td>&lt;hr /&gt;</td>
+          </tr>
+          <tr>
+            <td>&lt;br&gt;</td>
+            <td>Line break</td>
+            <td>Line 1&lt;br /&gt;Line 2</td>
+          </tr>
+          <tr>
+            <td>&lt;ol&gt;</td>
+            <td>Ordered List (Numbered)</td>
+            <td>&lt;ol&gt;&lt;li&gt;Milk&lt;/li&gt;&lt;li&gt;Sugar&lt;/li&gt;&lt;/ol&gt;</td>
+          </tr>
+          <tr>
+            <td>&lt;ul&gt;</td>
+            <td>Unordered List (Bullets)</td>
+            <td>&lt;ul&gt;&lt;li&gt;Milk&lt;/li&gt;&lt;li&gt;Sugar&lt;/li&gt;&lt;/ul&gt;</td>
+          </tr>
+          <tr>
+            <td>&lt;a&gt;</td>
+            <td>Anchor tag (Hyperlink)</td>
+            <td>&lt;a href="https://coderarmy.in" target="_blank"&gt;Visit Coder Army&lt;/a&gt;</td>
+          </tr>
+          <tr>
+            <td>&lt;img&gt;</td>
+            <td>Image</td>
+            <td>&lt;img src="url" alt="description" width="200" height="200"&gt;</td>
+          </tr>
+        </table>
+        </p>
+        <h1>Headings Hierarchy and Semantic Meaning</h1>
+        <p>
+          • Six levels of headings: &lt;h1&gt; through &lt;h6&gt;.<br><br>
+          • &lt;h1&gt; is the most important heading (highest priority).<br><br>
+          • Use only one &lt;h1&gt; per webpage for SEO and accessibility.<br><br>
+          • Subheadings are created with &lt;h2&gt;, &lt;h3&gt;, and so on following hierarchy.<br><br>
+          • Do not skip heading levels (e.g., don't jump from &lt;h1&gt; to &lt;h3&gt; without &lt;h2&gt;).
+        </p>
+        <h1>Lists in HTML</h1>
+        <p>
+          • <strong>Ordered List</strong>&lt;(ol)&gt;: Automatically numbered, used for stepwise information.<br><br>
+          • <strong>Unordered List</strong>&lt;(ul)&gt;: Bulleted list, used for unordered items.<br><br>
+          • Use &lt;(li)&gt; (list item) tag for each item inside lists.
+        </p>
+        <h1>Hyperlinks</h1>
+        <p>
+          • Created using &lt;a&gt; tag with href attribute specifying the URL.<br><br>
+          • target="_blank" opens link in a new tab.<br><br>
+          • Example: <a href="https://www.google.com" target="_blank">Visit Google</a>
+        </p>
+
+
+        <h1> Images</h1>
+        <p>
+          • Insert images with &lt;img&gt; tag.<br><br>
+          • Essential attributes:
+        <ul>
+          <li>&lt;src&gt;: URL or path to the image.</li><br>
+          <li>&lt;alt&gt;: Alternate text if image does not load.</li><br>
+          <li>&lt;width&gt; and &lt;height&gt;: Control image size.</li>
+        </ul>
+        </p>
+
+        <h1>Comments in HTML</h1>
+        <p>
+          • Helpful for explaining code.<br><br>
+          • Syntax:
+        <pre>&lt;!-- This is a comment --&gt;</pre>
+        • Comments do not render on the webpage.
+        </p>
+
+        <h1>Project: Building a Simple Website</h1>
+        <p>
+          • Using all learned tags.<br><br>
+          • Structure Example:
+        </p>
+        <img src="images/HTML.png" alt="HTML" width="900" height="400">
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Key Points Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>⭐ Key Points to Remember</h2>
+        <ul>
+          <li>HTML is a markup language to structure content on the web.</li>
+          <li>Use semantic tags (&lt;h1&gt;, &lt;p&gt;, &lt;ol&gt;, etc.) to provide meaning and hierarchy.</li>
+          <li>Only one &lt;h1&gt; tag should be used per webpage.</li>
+          <li>Use &lt;a&gt; tag for links, target="_blank" opens links in a new tab.</li>
+          <li>Use &lt;img&gt; tag to add images with proper alt text for accessibility.</li>
+          <li>Comments (&lt;!-- --&gt;) help document code without impacting webpage display.</li>
+          <li>Lists: &lt;ol&gt; for ordered, &lt;ul&gt; for unordered; list items go inside &lt;li&gt;.</li>
+          <li>Use VS Code and Live Server extension for faster development and preview.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Summary Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📋 Lecture Summary</h2>
+        <p>
+          HTML (HyperText Markup Language) is the fundamental language used to create webpages. It uses tags to
+          structure and semantically organize the content. You've learned how to set up a coding environment using VS
+          Code, write your first HTML file, and explore basic tags like headings (&lt;h1&gt; to &lt;h6&gt;), paragraphs
+          (&lt;p&gt;), lists (&lt;ol&gt;, &lt;ul&gt;, and &lt;li&gt;), hyperlinks (&lt;a&gt;), images (&lt;img&gt;), and
+          how to use comments.<br><br>
+          Understanding semantic tags is key for creating meaningful websites that are accessible and SEO-friendly. You
+          also learned how to build a simple website by creating headings, paragraphs, images, lists, and links.
+        </p>
+
+        <h3>🔗 Additional Resources</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+          <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
+          <li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Footer Navigation -->
+  <table border="1" cellpadding="10" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <a href="dashboard.html">⬅️ Back to Dashboard</a> |
+        <a href="3lec.html">Next Lecture: HTML: List & Tables ➡️</a>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+</body>
+
+</html>

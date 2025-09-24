@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 6 Notes - Deploying Website</title>
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <center>
+    <h1>📚 Lecture 6: Deploying Website</h1>
+  </center>
+
+
+
+  <!-- Video Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <h2>🎥 Lecture Video</h2>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <details>
+          <summary>Lecture 6: Deploying Website.</summary>
+          <iframe width="1000" height="500" src="https://www.youtube.com/embed/1pcikNlDB-4?start=379"
+            title="YouTube video" allowfullscreen>
+
+          </iframe>
+        </details>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Notes Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📝 Detailed Lecture Notes</h2>
+
+        <h1> Introduction to Media Tags</h1>
+        <p>Media tags are HTML elements that allow you to easily integrate audio, video, and YouTube videos into your
+          website.</p>
+
+        <h1> Adding an Audio File</h1>
+        <p>Syntax:</p>
+        <pre>
+&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+  Your browser does not support the audio element.
+&lt;/audio&gt;
+  </pre>
+        <ul>
+          <li>The <code>controls</code> attribute enables play, pause, and volume controls.</li><br>
+          <li>The <code>&lt;source&gt;</code> tag specifies the file path and type.</li><br>
+          <li>Fallback message is displayed if the browser does not support audio.</li><br>
+        </ul>
+
+        <h1> Adding a Video File</h1>
+        <p>Basic Syntax:</p>
+        <pre>
+&lt;video width="300" height="200" controls&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  Your browser does not support the video element.
+&lt;/video&gt;
+  </pre>
+        <ul>
+          <li>Set height and width using <code>height</code> and <code>width</code> attributes.</li><br>
+          <li>Use <code>controls</code> attribute for video controls.</li><br>
+          <li>Multiple sources can be provided for browser fallback support.</li><br>
+        </ul>
+
+        <h1> Embedding a YouTube Video</h1>
+        <p>Method 1: Embed using an iFrame</p>
+        <pre>
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" 
+ frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
+  </pre>
+        <ul>
+          <li><code>VIDEO_ID</code> is the unique identifier of the YouTube video.</li><br>
+          <li><code>allowfullscreen</code> enables full-screen playback.</li><br>
+          <li>To get the <code>VIDEO_ID</code> from a YouTube link, take the part after <code>watch?v=</code> and
+            replace it with <code>embed/</code> in the URL.</li>
+        </ul>
+
+        <h1> Creating a Multi-Page Website</h1>
+        <p>HTML file structure:</p>
+        <ul>
+          <li>Create separate HTML files like <code>index.html</code>, <code>contact.html</code>,
+            <code>about.html</code>, <code>courses.html</code>.
+          </li><br>
+          <li>Add navigation links in the header.</li>
+        </ul>
+        <p>Example navigation bar:</p>
+        <pre>
+&lt;header&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="about.html"&gt;About&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="courses.html"&gt;Courses&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+  </pre>
+
+        <p>Main section and footer:</p>
+        <pre>
+&lt;main&gt;
+  &lt;h1&gt;Page Title&lt;/h1&gt;
+  &lt;!-- Main content goes here --&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+  &lt;p&gt;© 2025 Your Company Name - All Rights Reserved&lt;/p&gt;
+&lt;/footer&gt;
+  </pre>
+
+        <h1> Creating a Contact Form</h1>
+        <pre>
+&lt;form&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name" required&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;label for="phone"&gt;Phone Number:&lt;/label&gt;
+  &lt;input type="tel" id="phone" name="phone" required&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;
+  </pre>
+        <h1>Entity</h1>
+        <table border="1" cellpadding="10" cellspacing="0">
+
+          <tr>
+            <th>Symbol</th>
+            <th>Description</th>
+            <th>Entity Name</th>
+            <th>Entity Number</th>
+          </tr>
+
+          <tbody>
+            <tr>
+              <td class="symbol">©</td>
+              <td class="desc">Copyright</td>
+              <td class="entity-name">&amp;copy;</td>
+              <td class="entity-num">&amp;#169;</td>
+            </tr>
+
+            <tr>
+              <td class="symbol">®</td>
+              <td class="desc">Registered Trademark</td>
+              <td class="entity-name">&amp;reg;</td>
+              <td class="entity-num">&amp;#174;</td>
+            </tr>
+
+            <tr>
+              <td class="symbol">™</td>
+              <td class="desc">Trademark</td>
+              <td class="entity-name">&amp;trade;</td>
+              <td class="entity-num">&amp;#8482;</td>
+            </tr>
+
+            <tr>
+              <td class="symbol">&lt;</td>
+              <td class="desc">Less-than (for showing code)</td>
+              <td class="entity-name">&amp;lt;</td>
+              <td class="entity-num">&amp;#60;</td>
+            </tr>
+
+            <tr>
+              <td class="symbol">&gt;</td>
+              <td class="desc">Greater-than (for showing code)</td>
+              <td class="entity-name">&amp;gt;</td>
+              <td class="entity-num">&amp;#62;</td>
+            </tr>
+
+            <tr>
+              <td class="symbol">&amp;</td>
+              <td class="desc">Ampersand</td>
+              <td class="entity-name">&amp;amp;</td>
+              <td class="entity-num">&amp;#38;</td>
+            </tr>
+
+            <tr>
+              <td class="symbol quote">"</td>
+              <td class="desc">Double Quote</td>
+              <td class="entity-name">&amp;quot;</td>
+              <td class="entity-num">&amp;#34;</td>
+            </tr>
+
+            <tr>
+              <td class="symbol">€</td>
+              <td class="desc">Euro Sign</td>
+              <td class="entity-name">&amp;euro;</td>
+              <td class="entity-num">&amp;#8364;</td>
+            </tr>
+          </tbody>
+        </table>
+        <h1> Deploying Website Using Netlify</h1>
+        <ol>
+          <li>Go to the Netlify website.</li><br>
+          <li>Create an account or sign in with Google.</li><br>
+          <li>Use the "Try Netlify Drop" option to upload your website folder.</li><br>
+          <li>After upload, you will get a shareable link to your website.</li><br>
+          <li>The website is secured with HTTPS.</li>
+        </ol>
+
+        <h1>Diagrams / Concepts</h1>
+        <p> Audio / Video tag structure:</p>
+        <pre>
+&lt;audio/video controls&gt;
+  &lt;source src="file" type="type"&gt;
+  Fallback message
+&lt;/audio/video&gt;
+  </pre>
+
+        <p> Converting YouTube link to iFrame embed:</p>
+        <pre>
+Original: https://www.youtube.com/watch?v=VIDEO_ID
+Embed: https://www.youtube.com/embed/VIDEO_ID
+  </pre>
+
+
+
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Key Points Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>⭐ Key Points to Remember</h2>
+        <ul>
+          <li>The <code>controls</code> attribute is essential for audio/video elements to display the player.</li><br>
+          <li>Multiple <code>&lt;source&gt;</code> tags provide fallback support for different browsers.</li><br>
+          <li>Use the correct YouTube video ID when embedding videos.</li><br>
+          <li>For multi-page websites, create separate HTML files and link them using anchor (<code>&lt;a&gt;</code>)
+            tags.</li><br>
+          <li>Use proper labels and input types in forms for better accessibility and functionality.</li><br>
+          <li>Platforms like Netlify allow you to easily deploy your website.</li><br>
+          <li>HTTPS is automatically enabled, keeping your website secure.</li><br>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+
+
+
+
+  <!-- Summary Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📋 Lecture Summary</h2>
+        <p>
+          We learned about HTML media tags, which allow us to add audio and video files, as well as YouTube videos, to
+          our website.
+          Next, we learned how to create a multi-page website by making separate HTML files and linking them together
+          using a navigation bar.
+          We also created a simple contact form for the contact page.
+          Finally, we understood how to use Netlify to make our website live, allowing it to be accessible on the
+          internet for anyone.
+        </p>
+
+        <h3>🔗 Additional Resources</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+          <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
+          <li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Footer Navigation -->
+  <table border="1" cellpadding="10" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <a href="index.html">⬅️ Back to Dashboard</a>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+</body>
+
+</html>

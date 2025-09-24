@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 4 Notes - 💻 HTML: File Path</title>
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <center>
+    <h1>📚 Lecture 4: 💻 HTML: File Path</h1>
+  </center>
+
+<table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <h2>🎥 Lecture Video</h2>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <details>=
+          <summary>Lecture 4: HTML: File Path.</summary>
+          <iframe width="1000" height="500" src="https://www.youtube.com/embed/k78lNSAB8VY" 
+            title="YouTube video" allowfullscreen>
+          </iframe>
+        </details>
+      </td>
+    </tr>
+  </table>
+  <br><br>
+
+  <!-- Video Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+
+      <td>
+        <h1> Introduction to File Path System in HTML</h1>
+        <p>When working with images or files in your HTML project, understanding file paths is crucial.</p>
+
+        <h2>Types of File Paths:</h2>
+        <p><b>Relative Path:</b> Path relative to your current file location.</p>
+        <p><b>Absolute Path:</b> Full path starting from the root directory of the system or server.</p>
+
+        <h3>Example of Relative Path:</h3>
+        <pre>
+Root Folder/
+│
+├── index.html
+├── dog.png
+├── alpha/
+│   └── line.png
+├── beta/
+    ├── cow.png
+    └── photos/
+        ├── first.png
+        └── second.png
+  </pre>
+
+        <p>If you want to reference dog.png in index.html (both in the same folder), use:</p>
+        <pre>&lt;img src="dog.png" alt="Dog Image" /&gt;</pre>
+
+        <p>To reference cow.png inside beta folder relative to index.html:</p>
+        <pre>&lt;img src="beta/cow.png" alt="Cow Image" /&gt;</pre>
+
+        <p>To go one level up (to parent folder), use ../:</p>
+        <pre>&lt;img src="../cat.png" alt="Cat Image" /&gt;</pre>
+
+        <h3>Explanation of Absolute Path:</h3>
+        <p>Absolute Path is the complete path from root.</p>
+        <p>Windows Example: C:/Users/John/Desktop/project/images/dog.png</p>
+        <p>Mac/Linux Example: /Users/John/Desktop/project/images/dog.png</p>
+        <p><b>Note:</b> Browsers do not allow absolute paths that access local system files for security reasons.</p>
+
+        <h1> Why Browsers Block Absolute Paths from Local System?</h1>
+        <ul>
+          <li>Security risk: A website should never access files from your local system without explicit permission.
+          </li><br>
+          <li>Otherwise, malicious code could steal sensitive data.</li><br>
+          <li>Only relative or server-based absolute paths should be used.</li>
+        </ul>
+
+        <h1> Boilerplate Code in HTML</h1>
+        <p><b>What is Boilerplate Code?</b></p>
+        <p>Basic standard markup to start an HTML document correctly and consistently.</p>
+
+        <h3>Example:</h3>
+        <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+  &lt;title&gt;Coder Army&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello Coder Army!&lt;/h1&gt;
+  &lt;h2&gt;How are you?&lt;/h2&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+  </pre>
+
+        <p><b>Why use Boilerplate?</b></p>
+        <ul>
+          <li>Defines the HTML version (HTML5 here).</li><br>
+          <li>Sets character encoding to UTF-8 (supports all languages).</li><br>
+          <li>Sets viewport for responsive design.</li><br>
+          <li>Ensures browsers render content properly and consistently.</li><br>
+          <li>Missing boilerplate may cause unexpected behavior especially with CSS and SEO.</li><br>
+        </ul>
+
+        <h1> Character Encoding: UTF-8</h1>
+        <ul>
+          <li>Computers store characters as numbers (binary).</li><br>
+          <li>UTF-8 supports many languages and emojis.</li><br>
+          <li>ASCII supports only 128 characters, while UTF-8 supports multi-byte characters.</li><br>
+          <li>Important for internationalization.</li><br>
+        </ul>
+
+        <h1> The &lt;div&gt; Tag in HTML</h1>
+        <p><b>What is &lt;div&gt;?</b></p>
+        <p>A container element used to group other HTML elements. Helps apply CSS styling collectively.</p>
+
+        <h3>Example:</h3>
+        <pre>
+&lt;div style="text-align:center; background-color: blue;"&gt;
+  &lt;h1&gt;Hello Coder Army&lt;/h1&gt;
+  &lt;h2&gt;How are you?&lt;/h2&gt;
+  &lt;h3&gt;Great!&lt;/h3&gt;
+&lt;/div&gt;
+  </pre>
+
+        <h1> Class and ID Selectors in HTML</h1>
+        <p><b>Class</b></p>
+        <pre>
+&lt;p class="second"&gt;Hello&lt;/p&gt;
+&lt;h2 class="second"&gt;Welcome&lt;/h2&gt;
+&lt;p class="second"&gt;Hi there&lt;/p&gt;
+
+CSS:
+.second {
+  text-align: center;
+}
+  </pre>
+
+        <p><b>ID</b></p>
+        <pre>
+&lt;p id="first"&gt;I am unique&lt;/p&gt;
+
+CSS:
+#first {
+  background-color: pink;
+}
+  </pre>
+
+        <h1> Basic Structure of a Webpage: Header, Main, Footer</h1>
+        <pre>
+-----------------
+|     Header    |
+|---------------|
+|      Main     |
+|               |
+|               |
+|---------------|
+|     Footer    |
+-----------------
+  </pre>
+    </tr>
+    </td>
+  </table>
+  <br><br>
+
+  <!-- Key Points Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>⭐ Key Points to Remember</h2>
+        <ul>
+          <li>Relative paths are preferred in HTML projects.</li><br>
+          <li>Use ../ to move one folder up.</li><br>
+          <li>Browsers block absolute paths that access local system files.</li><br>
+        </ul>
+
+        <h2>Boilerplate Code:</h2>
+        <ul>
+          <li>Always start with proper boilerplate for best compatibility.</li><br>
+          <li>Defines language, encoding (UTF-8), viewport, and title.</li>
+        </ul>
+
+        <h2>UTF-8 Encoding:</h2>
+        <ul>
+          <li>Supports multiple languages and emojis.</li><br>
+          <li>More versatile than ASCII.</li>
+        </ul>
+
+        <h2>&lt;div&gt; Usage:</h2>
+        <ul>
+          <li>Acts as a container to group elements.</li><br>
+          <li>Useful for applying common styling/positioning.</li>
+        </ul>
+
+        <h2>Class and ID:</h2>
+        <ul>
+          <li>Classes can be used multiple times.</li><br>
+          <li>IDs must be unique.</li><br>
+          <li>Both are used to target elements in CSS &amp; JS.</li>
+        </ul>
+
+        <h2>Basic Page Sections:</h2>
+        <ul>
+          <li>Header, Main, Footer are common webpage divisions.</li><br>
+          <li>Makes webpage structure clearer and easier to manage.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+
+
+
+
+  <!-- Summary Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📋 Lecture Summary</h2>
+        <p>
+          The lecture covered important HTML concepts including the file path system, understanding relative and
+          absolute
+          paths, and why browsers restrict access to local absolute paths for security.
+        </p>
+
+        <p>
+          Learning about the necessity of boilerplate HTML code that ensures your webpage renders correctly using
+          modern
+          standards, and the importance of UTF-8 encoding for universal character support.
+        </p>
+
+        <p>
+          Further, learning about the &lt;div&gt; tag which acts as a container element to group content together,
+          making it
+          easier to style multiple HTML elements at once. The concepts of CSS classes and unique IDs were explained for
+          grouping and uniquely identifying elements respectively.
+        </p>
+
+        <p>
+          Finally, a typical webpage division into <b>header</b>, <b>main content</b>, and <b>footer</b> was discussed,
+          providing
+          a foundation for organizing website layouts.
+        </p>
+
+        <h3>🔗 Additional Resources</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+          <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
+          <li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Footer Navigation -->
+  <table border="1" cellpadding="10" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <a href="dashboard.html">⬅️ Back to Dashboard</a> |
+        <a href="5lec.html">Next Lecture: HTML: Forms ➡️</a>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+</body>
+
+</html>

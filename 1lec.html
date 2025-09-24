@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 1 Notes - Introduction to Web Development</title>
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <center>
+    <h1>📚 Lecture 1: Introduction To Web Development</h1>
+  </center>
+
+
+
+  <!-- Video Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <h2>🎥 Lecture Video</h2>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <details>=
+          <summary>Lecture 1: Introduction To Web Development.</summary>
+          <iframe width="1000" height="500" src="https://www.youtube.com/embed/1pcikNlDB-4?start=379"
+            title="YouTube video" allowfullscreen>
+          </iframe>
+        </details>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Notes Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📝 Detailed Lecture Notes</h2>
+
+        <h1>🌐 What is the Internet?</h1>
+        <p>
+          • Internet is a medium for devices to communicate and transfer data.<br><br>
+          • Devices = computers, mobile phones, servers, etc.<br><br>
+          • Basic goal: exchange messages (e.g., "Hi", "Hello") between devices.<br><br>
+          <strong>Analogy: Internet as a Post Office<br></strong><br>
+          • To send a parcel (data), you need the sender’s and receiver’s address.<br><br>
+          • On the internet, these addresses are called IP Addresses — numerical labels assigned to devices to identify
+          them on the network.
+        </p>
+<img src="images/Internet.png" alt="Internet Working" width="500" height="300">
+        <h1>DNS Working Process</h1>
+        <p>
+          • Input in browser: e.g., coderarmy.in<br><br>
+          • Browser fetches website files (HTML, CSS, JavaScript) from a server whose IP address is resolved by DNS
+          (Domain Name System).<br><br>
+          • DNS serves as a phone book converting domain names into IP addresses.<br>
+        </p>
+
+        <h1>IP Address (Internet Protocol Address)</h1>
+        <p>
+          • An IP Address is a unique numerical address for each internet-connected device.<br><br>
+          • Format example: 12.3.45.6 (IPv4) or longer hexadecimal for IPv6.<br><br>
+          • Temporary and dynamic; assigned by your ISP (Internet Service Provider) when you connect to the
+          internet.<br><br>
+          • Reclaimed when you disconnect, possibly reassigned to another device.<br><br>
+          <strong>Contains two types:</strong><br><br>
+          • Public IP Address: Globally unique, assigned by ISP.<br><br>
+          • Private IP Address: Used inside local networks (e.g., 192.168.x.x), unique only within that network.
+        </p>
+<img src="images/Ip.png" alt="IP" width="500" height="500">
+        <h1> Domain Name System (DNS)</h1>
+        <p>
+          • Humans remember domain names like coderarmy.in better than numeric IP addresses.<br><br>
+          • DNS acts like the phonebook or directory translating domain names to IP addresses.<br><br>
+          <strong>Stepwise request process:</strong><br><br>
+          1. Check local DNS cache.<br><br>
+          2. Query recursive DNS resolver.<br><br>
+          3. Query root DNS servers (13 globally).<br><br>
+          4. Query Top-Level Domain (TLD) server (e.g., .com, .in).<br><br>
+          5.Query authoritative server for final IP.
+        </p>
+        <img src="images/DNS.png" alt="DNS" width="500" height="600">
+        <h1>Risks of Dynamic IP Addresses & MAC Address (Media Access Control Address)</h1>
+        <p>
+          • Dynamic IP addresses can cause data sent to wrong users if devices disconnected.<br><br>
+          • A unique physical address assigned to a device network interface.<br><br>
+          • Permanent, unlike IP addresses, and used for local network communication.<br><br>
+          • Format: 48-bit hexadecimal (e.g., 3C:22:FB:A3:B4:C5).<br><br>
+          • Devices have multiple MAC addresses for different network interfaces (WiFi, Ethernet, Bluetooth).<br>
+        </p>
+        <img src="images/Mac.png" alt="Mac" width="700" height="400">
+        <h1>Port Number</h1>
+        <p>
+          • Identifies specific applications or services on a device.<br><br>
+          • 16-bit unsigned integer (0 - 65535).<br><br>
+          • Helps the device know where to send or receive the data internally (e.g., web server listens on port 80 for
+          HTTP).<br><br>
+          • Some ports are well-known/reserved (0-1023), others are dynamic/private.<br><br>
+        </p>
+        <h1>Internet Communication Example</h1>
+        <p>
+          • Device A sends a message "Hi" to Device B.<br><br>
+          • Includes sender IP, sender MAC, sender port, receiver IP, receiver MAC, receiver port, and the message.<br><br>
+          • Secure communications use protocols like HTTPS which encrypt data.<br><br>
+          • HTTP = insecure; data can be read by interceptors.<br><br>
+          • HTTPS = secure; data is encrypted during transmission.<br>
+        <table border="1" cellpadding="10" cellspacing="0">
+          <tr>
+            <th>Feature</th>
+            <th>HTTP</th>
+            <th>HTTPS</th>
+          </tr>
+          <tr>
+            <td>Full Form</td>
+            <td>Hypertext Transfer Protocol</td>
+            <td>Hypertext Transfer Protocol Secure</td>
+          </tr>
+          <tr>
+            <td>Security</td>
+            <td>Not secure, data in plain text</td>
+            <td>Secure, data is encrypted</td>
+          </tr>
+          <tr>
+            <td>Data Privacy</td>
+            <td>Data can be intercepted and read</td>
+            <td>Data encrypted, only receiver can decrypt</td>
+          </tr>
+        </table>
+        </p>
+        <h1>IPv4 vs IPv6</h1>
+        <table border="1" cellpadding="10" cellspacing="0">
+          <tr>
+            <th>Aspect</th>
+            <th>IPv4</th>
+            <th>IPv6</th>
+          </tr>
+          <tr>
+            <td>Bit Length</td>
+            <td>32 bits</td>
+            <td>128 bits</td>
+          </tr>
+          <tr>
+            <td>Format</td>
+            <td>Dotted decimal (x.x.x.x)</td>
+            <td>Hexadecimal separated by colons</td>
+          </tr>
+          <tr>
+            <td>Address Count</td>
+            <td>~4.3 billion</td>
+            <td>Vastly larger - 2^128</td>
+          </tr>
+          <tr>
+            <td>Reason for IPv6</td>
+            <td>IPv4 addresses shortage</td>
+            <td>Provides enough IPs for future 500+ years</td>
+          </tr>
+        </table>
+
+        <h1> Network Devices</h1>
+        <p>
+          • <strong>Direct communication methods:</strong>Pen drive for data transfer (Not scalable)<br><br>
+          • <strong>Switch:</strong><br>
+          <ul>
+          ○ Connects multiple devices within the same local area network (LAN).<br><br>
+          ○ Uses MAC addresses to forward data.<br>
+          </ul>
+          • <strong>Router:</strong><br>
+          <ul>
+          ○ Connects different networks (LAN to LAN or LAN to Internet).<br><br>
+          ○ Routes data packets between networks based on IP addresses.<br><br>
+          ○ Has NAT feature: converts private IPs to public IP and vice versa.<br>
+          </ul>
+        </p>
+<img src="images/Router.png" alt="Internet Working" width="600" height="400">
+        <h1>Local Area Network (LAN) and Internet</h1>
+        <p>
+          • LAN is a local network; devices communicate using MAC addresses.<br><br>
+          • Internet combines multiple LANs via routers forming a global network.
+        </p>
+        <h1>Private vs Public IP Address</h1>
+        <p>
+          • Private IP addresses are unique within a LAN but can be duplicated across different LANs.<br><br>
+          • Public IP addresses are unique globally.<br><br>
+          • Your device shows private IP internally, but what websites see is your router’s public IP.
+        </p>
+        <h1>Router Internal Architecture</h1>
+        <p>
+          • Combines:
+        <ul>
+          ○ Router functionality (connects networks).<br><br>
+          ○ Switch functionality (connects devices inside LAN).<br><br>
+          ○ Wireless Access Controller (WAC) – manages WiFi connections.<br>
+        </ul>
+        </p>
+        <h1>Data Transfer Using MAC Address Locally</h1>
+        <p>
+          • Devices on LAN communicate using MAC addresses.<br><br>
+          • Internet not necessary; works via WiFi, Ethernet, Bluetooth.<br>
+        </p>
+        <h1>Web Development Basics</h1>
+        <h4>Client-Server Architecture</h4>
+        <p><strong>Client: </strong>Device requesting data (user’s browser).<br><br>
+          <strong>Server: </strong> Device serving data (web server hosting the website).
+        </p>
+        <h4>How a website loads: </h4>
+        <p>
+          1. Client requests a domain (e.g., coderarmy.in).<br><br>
+          2. DNS resolves domain to IP.<br><br>
+          3. Client sends a request to server IP.<br><br>
+          4. Server sends files back:<br>
+        <ul>
+          ○ HTML (content).<br><br>
+          ○ CSS (styling).<br><br>
+          ○ JavaScript (functionality & interactivity).<br>
+        </ul>
+        </p>
+        <h1>HTML, CSS, JavaScript: Differences</h1>
+        <table>
+          <table border="1" cellpadding="10" cellspacing="0">
+            <tr>
+              <th>Language</th>
+              <th>Purpose</th>
+              <th>Example Role</th>
+            </tr>
+            <tr>
+              <td>HTML</td>
+              <td>Defines structure/content</td>
+              <td>Text, images, paragraphs</td>
+            </tr>
+            <tr>
+              <td>CSS</td>
+              <td>Styles and layouts</td>
+              <td>Colors, fonts, positioning</td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>Adds interactivity &amp; logic</td>
+              <td>Button clicks, form validation, calculations</td>
+            </tr>
+          </table>
+
+          Example:
+          <ul>
+            • HTML is the skeleton.<br><br>
+            • CSS is the dressing.<br><br>
+            • JavaScript is the brain.<br>
+          </ul>
+
+          <h1>Difference Between Static and Dynamic Websites</h1>
+          <p>
+            <strong>Static: </strong>Just HTML + CSS, no interactive behavior.<br><br>
+            <strong>Dynamic: </strong> Includes JavaScript, handles events, user input, calculations.
+          </p>
+
+          <h1> Frontend, Backend & Database</h1>
+          <table>
+            <table border="1" cellpadding="10" cellspacing="0">
+              <tr>
+                <th>Component</th>
+                <th>Description</th>
+              </tr>
+              <tr>
+                <td>Frontend</td>
+                <td>Part user interacts with (HTML/CSS/JS or React)</td>
+              </tr>
+              <tr>
+                <td>Backend</td>
+                <td>Server handling business logic, authentication, data processing (NodeJS + ExpressJS or Spring Boot
+                  in
+                  Java)</td>
+              </tr>
+              <tr>
+                <td>Database</td>
+                <td>Stores data like user information, photos, videos (MongoDB, MySQL, etc.)</td>
+              </tr>
+            </table>
+<br>
+            Interaction Flow:<br><br>
+            User → Frontend → Backend → Database → Backend → Frontend → User<br>
+            <img src="images/Fullstack.png" alt="Internet Working" width="500" height="400">
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Key Points Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>⭐ Key Points to Remember</h2>
+        <ul>
+          <li>Internet = network of networks connected through routers.</li><br>
+          <li>Every device on internet has an IP address (public or private).</li><br>
+          <li> DNS translates domain names (like coderarmy.in) to IP addresses.</li><br>
+          <li>MAC address uniquely identifies devices on local network.</li><br>
+          <li>Port number identifies application on a device.</li><br>
+          <li>HTTPS encrypts data; HTTP does not.</li><br>
+          <li>IPv4 and IPv6 are IP address formats; IPv6 is the future due to shortage of IPv4 addresses.</li><br>
+          <li>Switch connects devices in LAN; Router connects multiple LANs to internet.</li><br>
+          <li>Frontend = UI and client-side logic; Backend = server-side business logic.</li><br>
+          <li>Backend + Frontend + Database knowledge = Full Stack Development.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+
+  <!-- Summary Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📋 Lecture Summary</h2>
+        <p>
+          This session introduces the foundational concepts of how the Internet works, the importance of IP and MAC
+          addresses, and how DNS helps translate human-friendly website names into numbers computers understand. It
+          explained the roles of routers and switches in networking, making global communication possible. You learned
+          the difference between IPv4 and IPv6 addressing systems and why private and public IP addresses coexist.<br><br>
+          The basics of web development were also covered, focusing on client-server architecture and how websites are
+          composed of HTML, CSS, and JavaScript to provide structure, styling, and interactivity.<br><br>
+           An overview of frontend, backend, and databases and how they combine to form full-stack
+          applications.
+        </p>
+
+        <h3>🔗 Additional Resources</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank">Mozilla Developer Network (MDN) Web Docs</a></li>
+          <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Footer Navigation -->
+  <table border="1" cellpadding="10" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <a href="dashboard.html">⬅️ Back to Dashboard</a> |
+        <a href="2lec.html">Next Lecture: HTML ➡️</a>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+</body>
+
+</html>

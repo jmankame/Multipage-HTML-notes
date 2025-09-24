@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 3 Notes -HTML: List & Tables</title>
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <center>
+    <h1>📚 Lecture 3:HTML: List & Tables</h1>
+  </center>
+
+
+
+  <!-- Video Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <h2>🎥 Lecture Video</h2>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <details>
+          <summary>Lecture 3:HTML: List & Tables.</summary>
+          <iframe width="1000" height="500" src="https://www.youtube.com/embed/1pcikNlDB-4?start=379"
+            title="YouTube video" allowfullscreen>
+          </iframe>
+        </details>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Notes Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📝 Detailed Lecture Notes</h2>
+
+        <h1>What is a Nested List?</h1>
+        <p>
+          A <strong>Nested List</strong> is a list that is contained within another list. You can have multiple levels
+          of nesting where a list item contains another list.
+        </p>
+        <strong>Types of Lists Covered</strong>
+        <p>
+          Ordered List (&lt;ol&gt;) — numbered lists.<br><br>
+          Unordered List (&lt;ul&gt;) — bulleted lists.
+        </p>
+        <strong>Example: Countries and Cities (Unordered List with Nested Lists)</strong><br><br>
+        What we want to arrange:
+        <p>
+          India |- Delhi |- Mumbai |- Goa<br><br>
+
+          USA |- California |- Texas<br><br>
+
+          England |- London |- Oval |- Yorkshire
+        </p>
+        HTML:
+        <ul>
+          <li>India
+            <ul>
+              <li>Delhi</li>
+              <li>Mumbai</li>
+              <li>Goa</li>
+            </ul>
+          </li>
+          <li>USA
+            <ul>
+              <li>California</li>
+              <li>Texas</li>
+            </ul>
+          </li>
+          <li>England
+            <ul>
+              <li>London</li>
+              <li>Oval</li>
+              <li>Yorkshire</li>
+            </ul>
+          </li>
+        </ul>
+        <strong>Explanation:</strong>
+        <p>
+          • Main list has countries (India, USA, England).<br><br>
+          • Each country item contains a nested unordered list of cities/states.
+        </p>
+        <strong>Example: Nested List with Ordered and Unordered Lists Combination</strong><br><br>
+        Delhi contains an ordered list inside an unordered list:(Input using HTML)
+        <pre>&lt;ul&gt;
+&lt;li&gt;India
+&lt;ul&gt;
+&lt;li&gt;Delhi
+&lt;ol&gt;
+&lt;li&gt;Dwakra&lt;/li&gt;
+&lt;li&gt;Vikaspuri&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;Mumbai&lt;/li&gt;
+&lt;li&gt;Goa&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</pre>
+        (Output:)<br>
+        <img src="images/Nesting.png" alt="Internet Working" width="400" height="300">
+        <h1>Creating Tables in HTML</h1>
+        <p>
+          <strong>What is a Table?</strong><br><br>
+          A <b>Table</b> in HTML is used to display data in rows and columns.<br><br>
+          <strong>Basic Table Tags:</strong>
+        <table border="1" cellpadding="10" cellspacing="0">
+          <tr>
+            <th>Tag</th>
+            <th>Description</th>
+          </tr>
+          <tr>
+            <td>&lt;table&gt;</td>
+            <td>Defines a table</td>
+          </tr>
+          <tr>
+            <td>&lt;tr&gt;</td>
+            <td>Defines a table row</td>
+          </tr>
+          <tr>
+            <td>&lt;td&gt;</td>
+            <td>Defines a table data (cell)</td>
+          </tr>
+          <tr>
+            <td>&lt;th&gt;</td>
+            <td>Defines a table header cell</td>
+          </tr>
+          <tr>
+            <td>&lt;thead&gt;</td>
+            <td>Groups header content</td>
+          </tr>
+          <tr>
+            <td>&lt;tbody&gt;</td>
+            <td>Groups body content</td>
+          </tr>
+          <tr>
+            <td>&lt;tfoot&gt;</td>
+            <td>Groups footer content</td>
+          </tr>
+        </table>
+        </p>
+        <strong>Example: Simple Table(Input in HTML)</strong>
+        <pre>&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Role&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Rohit&lt;/td&gt;
+    &lt;td&gt;Front-End Developer&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Mohit&lt;/td&gt;
+    &lt;td&gt;Back-End Developer&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Anjali&lt;/td&gt;
+    &lt;td&gt;Full Stack Developer&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</pre>
+        (Output:)<br>
+<img src="images/Table.png" alt="Table" width="300" height="300"><br>
+        <strong>Table Structure:</strong><br>
+        <ul>
+          <li><strong>Header Row</strong> contains column titles in &lt;th&gt;.</li><br>
+          <li><strong>Body Rows</strong> contain data in &lt;td&gt; cells.</li>
+        </ul>
+        <p>Adding Borders and Styling</p>
+        <ul>
+          <li>Use the border attribute or CSS to make table lines visible.</li>
+        </ul>
+        <p>Advanced Table Features: colspan and rowspan</p>
+        <ul>
+          <li>colspan allows a cell to span across multiple columns.</li><br>
+          <li>rowspan allows a cell to span across multiple rows.</li>
+        </ul>
+        Example of Colspan:(Input in HTML)
+        <pre>
+&lt;table border="1" cellpadding="10" cellspacing="0"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th colspan="2"&gt;Contact Info&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;John Doe&lt;/td&gt;
+    &lt;td&gt;1234567890&lt;/td&gt;
+    &lt;td&gt;john@example.com&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+</pre>
+        Output:<br>
+<img src="images/Table2.png" alt="Table" width="700" height="300"><br>
+        Example of Rowspan:(Input in HTML)
+        <pre>
+&lt;table border="1" cellpadding="10" cellspacing="0"&gt;
+  &lt;tr&gt;
+    &lt;th rowspan="2"&gt;System&lt;/th&gt;
+    &lt;th&gt;App&lt;/th&gt;
+    &lt;th&gt;Test&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;NB&lt;/td&gt;
+    &lt;td&gt;NV&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+</pre>
+        Output:<br>
+<img src="images/Table3.png" alt="Internet Working" width="400" height="200"><br>
+        <strong>Step-by-step approach to creating complex tables:</strong>
+        <ol>
+          <li>Count the maximum number of rows and columns.</li><br>
+          <li>Create the table header with &lt;thead&gt;.</li><br>
+          <li>Create the body with &lt;tbody&gt;.</li><br>
+          <li>Use <code>colspan</code> and <code>rowspan</code> to merge cells as required.</li><br>
+          <li>Insert data cells (&lt;td&gt;) accordingly.</li><br>
+          <li>Preview and debug.</li>
+        </ol>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Key Points Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>⭐ Key Points to Remember</h2>
+        <p>
+          • Use &lt;ul&gt; for unordered and &lt;ol&gt; for ordered lists.<br><br>
+          • Nested lists can be created by placing a list inside a &lt;li&gt; element.<br><br>
+          • &lt;table&gt; tag defines the table.<br><br>
+          • &lt;tr&gt; tags define rows.<br><br>
+          • &lt;th&gt; tags define header cells, usually bold.<br><br>
+          • &lt;td&gt; tags define normal data cells.<br><br>
+          • Use <code>colspan</code> to span a cell across multiple columns.<br><br>
+          • Use <code>rowspan</code> to span a cell across multiple rows.<br><br>
+          • Organize tables using &lt;thead&gt;, &lt;tbody&gt;, and &lt;tfoot&gt; for clarity and SEO benefits.<br><br>
+          • Tables are for tabular data only, not layout design.<br><br>
+          • Use borders or CSS styles to improve table readability.<br><br>
+        </p>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Summary Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📋 Lecture Summary</h2>
+        <p>
+          <b>Nested Lists</b> — How to create lists within lists to represent hierarchical data cleanly. <br><br>
+          • Simple lists: &lt;ul&gt; and &lt;ol&gt;. <br>
+         •  Nested structure for multiple levels. <br>
+          • Used for menus, categories, and organizational data. <br><br>
+
+          <b>Tables</b> — How to create structured data tables with rows and columns. <br><br>
+         •  Table tags and their roles (&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;, &lt;thead&gt;, &lt;tbody&gt;,
+          &lt;tfoot&gt;). <br>
+          • Applying <code>colspan</code> and <code>rowspan</code> to merge cells horizontally and vertically. <br>
+         •  Organizing data clearly with headers and body sections. <br><br>
+
+        </p>
+
+
+        <h3>🔗 Additional Resources</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+          <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
+          <li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Footer Navigation -->
+  <table border="1" cellpadding="10" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <a href="dashboard.html">⬅️ Back to Dashboard</a> |
+        <a href="4lec.html">Next Lecture: HTML: File Path ➡️</a>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+</body>
+
+</html>

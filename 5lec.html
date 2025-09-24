@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 5 Notes - HTML: Forms</title>
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <center>
+    <h1>📚 Lecture 5: HTML: Forms</h1>
+  </center>
+
+
+
+  <!-- Video Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <h2>🎥 Lecture Video</h2>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <details>
+          <summary>Lecture 5: HTML: Forms.</summary>
+          <iframe width="1000" height="500" src="https://www.youtube.com/embed/1pcikNlDB-4?start=379"
+            title="YouTube video" allowfullscreen>
+
+          </iframe>
+        </details>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Notes Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📝 Detailed Lecture Notes</h2>
+
+        <h1>Introduction to Forms in HTML</h1>
+        <p>A Form is a way to collect user input on a website.</p>
+        <p>Common examples:</p>
+        <ul>
+          <li>Student registration forms</li>
+          <li>Login and signup forms</li>
+          <li>Job application forms</li>
+        </ul>
+        <p>The form takes information and submits it to the backend/database.</p>
+
+        <h1>Basic Form Structure</h1>
+        <p>The <code>&lt;form&gt;</code> tag encloses the form content.</p>
+        <p>The <code>action</code> attribute defines the URL where the form data is sent (can be empty for now).</p>
+
+        <h1>Input Element</h1>
+        <p>Used to take various types of input.</p>
+        <p>Syntax: <code>&lt;input type="text" name="username" id="username"&gt;</code></p>
+        <p>Common Input Types:</p>
+        <ul>
+          <li>text – for normal text input</li>
+          <li>number – for numeric input (only numbers allowed)</li>
+          <li>password – hides input characters</li>
+          <li>file – upload files</li>
+          <li>radio – select among multiple options (only one can be selected)</li>
+          <li>checkbox – select multiple options</li>
+          <li>submit – submit the form</li>
+          <li>reset – clear the form</li>
+        </ul>
+
+        <h1>Labels</h1>
+        <p>A <code>&lt;label&gt;</code> is used to describe an input field. Labels can be linked to inputs using
+          <code>for</code> and <code>id</code> attributes.
+        </p>
+        <p>Example:</p>
+        <label for="username">Name:</label>
+        <input type="text" id="username" name="username">
+
+        <h1>Name-Value Pair</h1>
+        <p>Each input field has a <strong>name</strong> and a <strong>value</strong>. When submitted, the form sends
+          name-value pairs to the backend.</p>
+        <p>Example:</p>
+        <ul>
+          <li>name = rohit</li>
+          <li>fatherName = ram</li>
+          <li>age = 28</li>
+          <li>password = ********</li>
+        </ul>
+        <p>Importance of <code>name</code> attribute: Backend uses the name attribute to map the submitted data. Without
+          name, data does not get submitted.</p>
+
+        <h1>Radio Buttons for Gender</h1>
+        <p>Only one option can be selected (e.g., male, female, other). Must have the same name attribute but different
+          values.</p>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="other">Other</label>
+        <input type="radio" id="other" name="gender" value="other">
+
+        <h1>Checkbox for Multi-Select Options</h1>
+        <p>Allows selecting multiple options. Each checkbox must have the same name for grouping and distinct values.
+        </p>
+        <label for="sports">Sports</label>
+        <input type="checkbox" id="sports" name="interest" value="sports">
+        <label for="music">Music</label>
+        <input type="checkbox" id="music" name="interest" value="music">
+        <label for="volunteering">Volunteering</label>
+        <input type="checkbox" id="volunteering" name="interest" value="volunteering">
+
+        <h1>Textarea for Large Text Input</h1>
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" rows="5" cols="30"></textarea>
+
+        <h1>Dropdown Select</h1>
+        <label for="course">Select your course:</label>
+        <select id="course" name="course">
+          <option value="csc">Computer Science</option>
+          <option value="mech">Mechanical Engineering</option>
+          <option value="civil">Civil Engineering</option>
+        </select>
+
+        <h1>File Upload</h1>
+        <label for="photo">Upload your photo:</label>
+        <input type="file" id="photo" name="photo">
+
+        <h1>Required Attribute</h1>
+        <p>To make input fields mandatory:</p>
+        <input type="text" name="username" required>
+
+        <h1>Submit and Reset Buttons</h1>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+        <p>OR using <code>&lt;button&gt;</code> tag:</p>
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+        <h1>How Data Travels From Frontend to Backend</h1>
+        <p>User fills form in browser → Clicks Submit button → Browser sends name-value pairs to backend server →
+          Backend stores data in the database (like Excel table with rows and columns)</p>
+
+        <h1>Summary Diagram of Form Elements</h1>
+        <ul>
+          <li>Form
+            <ul>
+              <li>Text Input (Name, Age, etc.)</li><br>
+              <li>Password Input</li><br>
+              <li>Radio Buttons (Gender)</li><br>
+              <li>Checkboxes (Interests)</li><br>
+              <li>Textarea (Address)</li><br>
+              <li>Dropdown (Course)</li><br>
+              <li>File Upload (Photo)</li><br>
+              <li>Submit Button</li><br>
+              <li>Reset Button</li><br>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Key Points Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>⭐ Key Points to Remember</h2>
+        <ul>
+          <li>Forms collect user information for websites.</li><br>
+          <li>Use <code>&lt;form&gt;</code> to enclose inputs.</li><br>
+          <li>Input elements require a <code>name</code> attribute for backend processing.</li><br>
+          <li>Use labels with <code>for</code> and input <code>id</code> to link text to inputs.</li><br>
+          <li>Use radio buttons for exclusive options; checkboxes for multiple selections.</li><br>
+          <li>Dropdown menus are created with <code>&lt;select&gt;</code> and <code>&lt;option&gt;</code>.</li><br>
+          <li>Use <code>required</code> attribute to ensure essential fields are filled.</li><br>
+          <li>Use <code>value</code> attribute to send the correct data to backend, especially for radio buttons and
+            checkboxes.</li><br>
+          <li>Data is sent in name-value pairs to the backend for storage.</li><br>
+          <li>Buttons can be created with <code>&lt;input&gt;</code> or <code>&lt;button&gt;</code>.</li><br>
+          <li>Use <code>type="password"</code> for secure input fields.</li><br>
+          <li>File upload is handled with <code>type="file"</code>.</li><br>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+
+
+
+
+  <!-- Summary Section -->
+  <table border="1" cellpadding="15" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td>
+        <h2>📋 Lecture Summary</h2>
+        <p>An HTML form is essential for collecting data from users on a website. It contains various input types such
+          as:</p>
+        <ul>
+          <li>Text</li><br>
+          <li>Number</li><br>
+          <li>Password</li><br>
+          <li>Radio buttons</li><br>
+          <li>Checkboxes</li><br>
+          <li>Dropdowns</li><br>
+          <li>Textareas</li><br>
+          <li>File uploads</li><br>
+        </ul>
+        <p>Each input must have a unique name to allow back-end systems to identify what data belongs
+          where. Labels improve accessibility and user interaction by linking descriptions to inputs.</p>
+        
+        <h3>🔗 Additional Resources</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+          <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
+          <li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <!-- Footer Navigation -->
+  <table border="1" cellpadding="10" cellspacing="0" width="90%" align="center">
+    <tr>
+      <td align="center">
+        <a href="dashboard.html">⬅️ Back to Dashboard</a> |
+        <a href="6lec.html">Next Lecture: Deploying Website ➡️</a>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+</body>
+
+</html>
